@@ -1,0 +1,13 @@
+header:
+  version: 14
+  includes:
+    - ../common.yaml
+
+# Renesas RZ/G2L SMARC Evaluation Kit (R9A07G044L)
+# Machine config lives in meta-renesas (scarthgap/rz).
+machine: smarc-rzg2l
+
+local_conf_header:
+  wks: |
+    # A/B OTA partition layout (see meta/meta-polaris/wic/sdimage-rzg2l.wks)
+    WKS_FILE = "sdimage-rzg2l.wks"

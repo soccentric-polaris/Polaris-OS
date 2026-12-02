@@ -1,0 +1,10 @@
+header:
+  version: 14
+
+repos:
+  meta-polaris:
+    url: https://github.com/soccentric-polaris/meta-polaris.git
+    branch: develop
+    path: meta/meta-polaris
+    layers:
+      .:
