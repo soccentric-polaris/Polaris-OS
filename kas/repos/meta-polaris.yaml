@@ -4,7 +4,7 @@ header:
 repos:
   meta-polaris:
     url: https://github.com/soccentric-polaris/meta-polaris.git
-    branch: develop
+    branch: master
     path: meta/meta-polaris
     layers:
       .:
