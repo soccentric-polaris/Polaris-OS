@@ -10,7 +10,9 @@ header:
     - repos/polaris-instrumentation.yaml
 
 distro: poky
-target: polaris-image
+target:
+  - polaris-image-production
+  - polaris-image-ivv
 
 local_conf_header:
   base: |
